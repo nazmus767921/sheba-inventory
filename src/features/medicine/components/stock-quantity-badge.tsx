@@ -17,7 +17,7 @@ export function StockQuantityBadge(props: StockQuantityBadgeProps) {
   return (
     <div className='flex items-center gap-1.25 px-0.5 py-0.5 select-none sm:gap-2'>
       <RadialPercentageBar percent={props.percent} barColor={`var(${classes.icon})`} />
-      <Badge
+     {props.children && <Badge
         variant={badgeVariant}
         className={cn(
           'h-12 min-w-18 rounded border-0 font-semibold',
@@ -29,7 +29,7 @@ export function StockQuantityBadge(props: StockQuantityBadgeProps) {
       >
         {props.children}
         <span>ML</span>
-      </Badge>
+      </Badge>}
     </div>
   )
 }

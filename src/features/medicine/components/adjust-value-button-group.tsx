@@ -13,8 +13,8 @@ interface AdjustValueButtonGroupBaseProps {
 const actionButtonClass = cva('ease-out-expo duration-300 cursor-pointer', {
   variants: {
     size: {
-      default: 'size-6',
-      md: 'size-8'
+      default: 'size-10',
+      lg: 'size-13'
     },
     style: {
       'semi-transparent': 'opacity-10 hover:opacity-100 text-foreground',
@@ -30,8 +30,8 @@ const actionButtonClass = cva('ease-out-expo duration-300 cursor-pointer', {
 const valueWrapperClass = cva('text-sm text-muted-foreground gap-0.5 flex justify-center items-center px-2', {
   variants: {
     size: {
-      default: 'h-6 text-xs',
-      md: 'h-8 text-sm'
+      default: 'h-10 text-xs',
+      lg: 'h-13 text-sm'
     },
     textSize: {
       xs: 'text-xs',

@@ -40,13 +40,13 @@ export const ListFilters = () => {
 function FilterButton({ children, href, onClick }: { children: ReactNode; onClick?: () => void; href?: Href }) {
   if (href) {
     return (
-      <Button variant={'secondary'} size={'sm'} className='rounded-sm px-4 py-5' onClick={onClick} asChild>
+      <Button variant={'secondary'} size={'sm'} className='rounded-sm px-4 py-5 text-sm' onClick={onClick} asChild>
         <Link href={href}>{children}</Link>
       </Button>
     )
   } else {
     return (
-      <Button variant={'secondary'} size={'sm'} className='rounded-sm px-4 py-5' onClick={onClick}>
+      <Button variant={'secondary'} size={'sm'} className='rounded-sm px-4 py-5 text-sm' onClick={onClick}>
         {children}
       </Button>
     )

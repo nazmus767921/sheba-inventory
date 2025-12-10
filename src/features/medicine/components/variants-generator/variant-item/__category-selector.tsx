@@ -41,7 +41,7 @@ export const VariantCategorySelector = withForm({
       <Field className='col-span-full mt-1 w-full'>
         <FieldLabel className='sr-only'>Category</FieldLabel>
         <Select {...props}>
-          <SelectTrigger className='bg-input/40! h-8! w-full capitalize'>
+          <SelectTrigger className='bg-input/40! w-full capitalize'>
             <SelectValue placeholder='Select medicine type' />
           </SelectTrigger>
           <SelectContent>

@@ -133,7 +133,7 @@ function ListHeader({ isCollapsed, index, medicine, isLowStock, hasStocks, toggl
       })}
       onClick={onHeaderClick}
     >
-      <ItemTitle className='text-base'>
+      <ItemTitle className='text-sm'>
         {/* SERIALS */}
         {rowSerial !== null && <SerialBadge className={badgeClassName}>{rowSerial}</SerialBadge>}
 
@@ -221,9 +221,7 @@ function Stock({ stock, medicine }: StockProps) {
       <ItemContent>
         <div className='flex items-center justify-end gap-1'>
           {/* STOCK QUANTITY BADGE */}
-          <StockQuantityBadge percent={totalRemainingPercentage} variant={stockStatus}>
-            {stock.remainingMl}
-          </StockQuantityBadge>
+          <StockQuantityBadge percent={totalRemainingPercentage} variant={stockStatus}/>
 
           {/* STOCK USE BUTTON (Deduct action) */}
           {currentRemainingMl !== null ? (

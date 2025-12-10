@@ -1,4 +1,5 @@
 import type { VariantFormType } from '@/features/medicine/types'
+import { nanoid } from 'nanoid'
 
 /**
  * Generates PotencyVariant objects from a list of keywords.
@@ -15,7 +16,7 @@ export const generateVariants = (keywords: string[]): VariantFormType[] => {
     const potencyDisplay = isMotherTincture ? 'ϕ' : keyword
 
     const newGeneratedvariant: VariantFormType = {
-      key: crypto.randomUUID(),
+      key: nanoid(),
       keyword: keyword,
       potencyDisplay: potencyDisplay,
       lowStockThresholdMl: Math.ceil(Math.random() * 20000),

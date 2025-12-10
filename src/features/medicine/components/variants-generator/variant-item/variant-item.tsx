@@ -30,7 +30,7 @@ export const VariantItem = withForm({
       <ListItem
         className={cn(
           props.className,
-          'bg-card ease-fluid rounded-2xl pt-3 pr-2 pb-3 shadow transition-all duration-300',
+          'bg-card ease-fluid rounded-sm pt-3 pr-2 pb-3 shadow transition-all duration-300',
           // "data-[expanded=true]:pb-0.5"
           // styles for representing variant medicine type
           {

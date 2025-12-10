@@ -32,7 +32,6 @@ export const NumericInput = ({
       handleDecrease={handleDecrease}
       handleIncrease={handleIncrease}
       style='normal'
-      size='md'
     >
       <Input
         value={value}
@@ -43,7 +42,7 @@ export const NumericInput = ({
         min={min}
         max={max}
         placeholder={placeholder}
-        className='focus-visible:border-input text-center focus-visible:ring-0'
+        className='focus-visible:border-input text-center h-10 focus-visible:ring-0'
       />
     </AdjustValueButtonGroup>
   )

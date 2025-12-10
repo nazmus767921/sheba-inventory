@@ -26,11 +26,11 @@ export const TopRow = withForm({
     return (
       <React.Fragment>
         {/* Potency Name */}
-        <span className='max-w-full truncate ps-1 font-semibold tracking-wide'>
+        <span className='max-w-full truncate px-1 font-semibold tracking-wide'>
           <Badge
             variant={'outline'}
-            className={cn('text-md rounded-sm', {
-              'pe-0.5': variant.category === 'mother'
+            className={cn('text-md rounded-sm px-3', {
+              'pe-1.25': variant.category === 'mother'
             })}
           >
             {variant.potencyDisplay}
@@ -71,7 +71,6 @@ export const TopRow = withForm({
                   return prevValue + steps
                 })
               }}
-              size={'md'}
               textSize={'sm'}
             />
           )}
