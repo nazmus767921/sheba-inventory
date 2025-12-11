@@ -3,9 +3,13 @@ import type { ReactNode } from 'react'
 import { ScrollAreaHorizontal } from '@/components/horizontal-scroll'
 import { Button } from '@/components/ui/button'
 import type { Href } from '@/types'
+import { useQueryState } from 'nuqs'
+import { InventoryFilterQueryStr } from '../constants/shared'
+
+
 
 type Filters = {
-  queryStr: Lowercase<string>
+  queryStr: Lowercase<InventoryFilterQueryStr>
   label: string
 }
 const filters: Filters[] = [
@@ -38,6 +42,7 @@ export const ListFilters = () => {
 }
 
 function FilterButton({ children, href, onClick }: { children: ReactNode; onClick?: () => void; href?: Href }) {
+
   if (href) {
     return (
       <Button variant={'secondary'} size={'sm'} className='rounded-sm px-4 py-5 text-sm' onClick={onClick} asChild>
